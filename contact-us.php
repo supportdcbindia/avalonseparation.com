@@ -25,7 +25,7 @@
                         <img src="assets/images/icon/office.png" alt="">
                     </div>
                     <h5>Head Office</h5>
-                    <p>Shed NO-59/1, Block No-574, Tp-110, Nr.Shradhha Estate Hathijan, Ta. Ahmedabad, Dist. Ahmedabad-382445</p>
+                    <p>Plot No. 11, Ram Industrial Park, Nr. Shayona Estate, Inside Panchratna Estate, Ramol Vatva Over Bridge, G.I.D.C. Vatva, Ahmedabad-382445</p>
                 </div>
                 <div class="ContactAddressItem">
                     <div class="Icon">
